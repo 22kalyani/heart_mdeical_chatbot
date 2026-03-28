@@ -1,0 +1,10 @@
+what are the symptoms heart attack
+I was facing left hand pain and also jaw pain what may be the reason
+   
+
+
+
+run the chatbot
+cd C:\Users\HP\CareAI\CareAI
+venv\Scripts\activate
+python app.py
